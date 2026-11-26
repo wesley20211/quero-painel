@@ -1,0 +1,23 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'">
+<title>Configuracoes</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;padding:22px;color:#222;background:#fff}
+h2{margin:0 0 4px}small{color:#666}label{display:block;margin:16px 0 6px;font-weight:600}
+input[type=text],select{width:100%;box-sizing:border-box;padding:10px;border:1px solid #bbb;border-radius:8px;font-size:15px}
+.row{display:flex;gap:10px;margin-top:22px}button{padding:11px 16px;border:0;border-radius:8px;font-size:15px;cursor:pointer;background:#964b00;color:#fff}
+button.o{background:#fff;color:#964b00;border:1px solid #964b00}#msg{margin-top:14px;min-height:22px;font-size:14px}
+.ck{display:flex;align-items:center;gap:8px;margin-top:16px;font-weight:600}
+</style>
+<body>
+<h2>QUERO+ Painel</h2><small>Configuracao deste computador</small>
+<label for="url">Endereco do painel</label>
+<input type="text" id="url" placeholder="https://meusite.com.br/painel.html" autocomplete="off">
+<label for="prn">Impressora das comandas</label>
+<select id="prn"></select>
+<small>Escolha a termica. "Padrao do Windows" usa a impressora padrao.</small>
+<div class="ck"><input type="checkbox" id="auto"><label for="auto" style="margin:0">Abrir junto com o Windows</label></div>
+<div class="row"><button id="save">Salvar e abrir o painel</button><button class="o" id="test">Imprimir teste</button></div>
+<div id="msg"></div>
+<script src="settings.js"></script>
+</body></html>

@@ -1,0 +1,39 @@
+{
+  "name": "quero-painel",
+  "productName": "QUERO+ Painel",
+  "version": "1.0.0",
+  "description": "Painel QUERO+ com impressao automatica de comandas",
+  "main": "src/main.js",
+  "author": "QUERO+",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never",
+    "release": "electron-builder --win --publish always"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "br.com.queromais.painel",
+    "productName": "QUERO+ Painel",
+    "directories": { "output": "dist" },
+    "files": ["src/**/*", "package.json"],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false
+    },
+    "publish": [{ "provider": "github", "owner": "wesley20211", "repo": "quero-painel" }]
+  }
+}
